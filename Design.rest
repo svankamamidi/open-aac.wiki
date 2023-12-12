@@ -1,0 +1,55 @@
+Schema design
+
+[
+	{
+		"name": "I want",
+		"type": "folder",
+		"parent": "root",
+		"value": [],
+                "image": Base64 code or URL
+	},
+	{
+		"name": "Drive",
+		"type": "folder",
+		"parent": "root",
+		"value": [
+			{
+				"name": "Chandanagar",
+				"type": "message",
+				"parent": "Drive"
+			},
+			{
+				"name": "Mamatha hospital",
+				"type": "message",
+				"parent": "Drive"
+			},
+			{
+				"name": "Metro road",
+				"type": "message",
+				"parent": "Drive"
+			}
+		]
+	},
+	{
+		"name": "Yes, No",
+		"type": "folder",
+		"parent": "root",
+		"value": [
+			{
+				"name": "Yes",
+				"type": "message",
+				"parent": "Yes, No"
+			},
+			{
+				"name": "No",
+				"type": "message",
+				"parent": "Yes, No"
+			},
+			{
+				"name": "ABC",
+				"type": "folder",
+				"parent": "Yes, No"
+			}
+		]
+	}
+]
