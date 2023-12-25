@@ -5,4 +5,5 @@ Roadmap
 * Implement breadcrumbs
 * Ability to add more than 2 levels of folders - Done
 * During edit context menu should close when I click outside
+* Choosing picture from internet search
 
