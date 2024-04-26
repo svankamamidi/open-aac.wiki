@@ -1,5 +1,6 @@
 Roadmap
 
+* If using for first time load with default folder contents. 
 * Dragging
 * Edit folder, item name - Testing
 * Edit folder/item photo - Testing
