@@ -1,8 +1,8 @@
 Roadmap
 
 * Dragging
-* Edit folder, item name - WIP
-* Edit folder/item photo - WIP
+* Edit folder, item name - Testing
+* Edit folder/item photo - Testing
 * During edit context menu should close when I click outside
 * Choosing picture from internet search
 * Remove copy/text selection capability so that screen wont move - Done
