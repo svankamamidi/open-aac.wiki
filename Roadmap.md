@@ -1,11 +1,11 @@
 Roadmap
 
-* If using for first time load with default folder contents. 
 * Dragging
 * Edit folder, item name - Testing
 * Edit folder/item photo - Testing
 * During edit context menu should close when I click outside
 * Choosing picture from internet search
+* If using for first time load with default folder contents - Done
 * Remove copy/text selection capability so that screen wont move - Done
 * Implement breadcrumbs - Done
 * Provide demo link in admin view - Done
