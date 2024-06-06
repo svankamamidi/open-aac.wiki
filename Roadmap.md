@@ -1,6 +1,7 @@
 Roadmap
 
 * Passkey for administration/settings
+* Big keyboard
 * Dragging
 * Edit folder, item name - Testing
 * Edit folder/item photo - Testing
